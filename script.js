@@ -104,6 +104,11 @@ function saveToHistory(city) {
     loadHistory();
 }
 
+function clearHistory() {
+    localStorage.removeItem("weatherHistory");
+    document.getElementById("history").innerHTML = "";
+}
+
 // Load search history
 function loadHistory() {
     let history = JSON.parse(localStorage.getItem("weatherHistory")) || [];
