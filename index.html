@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Weather Integration App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Weather Dashboard</h1>
+
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Enter city name">
+            <button onclick="getWeather()">Search</button>
+            <button onclick="getLocationWeather()">My Location</button>
+        </div>
+
+        <div id="result"></div>
+
+        <div class="history-section">
+            <h3>Search History</h3>
+            <ul id="history"></ul>
+        </div>
+
+        <footer>
+            Built using OpenWeather REST API • Deployed Ready
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
